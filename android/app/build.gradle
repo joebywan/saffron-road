@@ -423,7 +423,7 @@ dependencies {
     implementation 'androidx.webkit:webkit:1.17.1'
     // ComponentActivity, for OnBackPressedDispatcher — the only back handling
     // that still fires once predictive back is on by default (targetSdk 36).
-    implementation 'androidx.activity:activity:1.13.0'
+    implementation 'androidx.activity:activity:1.13.1'
     // ViewCompat/WindowInsetsCompat, for the cutout and system-bar insets.
     implementation 'androidx.core:core:1.18.0'
 }
